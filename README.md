@@ -1,4 +1,4 @@
-# 📊 Portafolio de Proyectos en Análisis de Datos
+# 📊 Porfolio de Proyectos en Análisis de Datos
 
 Bienvenido/a a mi porfolio 👋  
 
